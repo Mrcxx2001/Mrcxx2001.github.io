@@ -1,0 +1,177 @@
+@font-face{font-family:"Manrope";src:url(manrope-regular.woff) format("woff");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(inter.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(inter-medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(inter-semibold.woff) format("woff");font-weight:600 800;font-display:swap}
+:root{--ink:#0c2546;--blue:#1056a8;--line:#d7e2ee;--text:#344962;--bar:5rem;color:var(--ink);font:100%/1.65 Inter,Arial,sans-serif;scroll-padding-top:var(--bar);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body,h1,h2,h3,h4,p,figure{margin:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+header,footer{flex:none}
+main{display:flex;flex:1 0 auto;flex-direction:column}
+main>section{flex:1 0 auto}
+a{text-decoration:none;color:inherit}
+button{font:inherit;padding:0;background:none;border:0;color:var(--blue);cursor:pointer}
+a,button{transition:color .18s,background-color .18s}
+a:hover,button:hover{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:3px solid #478ee0;outline-offset:5px;border-radius:3px}
+svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+h1,h2,h3,h4,h5,h6,.brand,nav a{font-family:"Manrope",Arial,sans-serif;font-weight:400;line-height:1.18}
+.wrap{width:min(84%,75rem);margin-inline:auto}
+.skip{position:fixed;top:-10rem;left:1rem;background:white;padding:.6rem 1.5rem;z-index:10}
+.skip:focus{top:1rem}
+header{position:sticky;top:0;background:#fff;z-index:5;border-bottom:1px solid #dfe8f2}
+.bar,.brand,nav,nav a,.actions,.actions a,.tools,.tools button,footer .wrap{display:flex;align-items:center}
+.bar{height:calc(var(--bar) - 1px);justify-content:space-between}
+.brand{gap:.7rem;font-size:1.75rem;letter-spacing:-.035em}
+.brand img{width:2.37rem;height:2.37rem}
+nav{align-self:stretch;font-size:clamp(1.125rem,1.1vw,1.1875rem);gap:clamp(1.8rem,3.5vw,3.5rem)}
+nav a{position:relative;line-height:1.25}
+nav a[aria-current]{color:var(--blue)}
+nav a:after{content:'';position:absolute;bottom:calc(50% - 1.35rem);height:2px;left:0;right:0;background:var(--blue);transform:scaleX(0);transition:transform .2s}
+nav a[aria-current]:after,nav a:hover:after{transform:scaleX(1)}
+.mail:hover,.study:hover,.tools a:hover,.tools button:hover,footer a:hover{text-decoration:underline;text-underline-offset:.24em}
+.orcid:hover{color:#568316}
+#patents{padding-top:clamp(3rem,5vw,5rem)}
+.profile{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(to right,#eff7ff 0%,#fff 100%);border-bottom:1px solid var(--line)}
+.identity{display:flex;align-items:center;gap:clamp(2rem,3.5vw,3.5rem);padding:clamp(2.4rem,3.6vw,3.6rem) 0}
+.portrait{display:block;width:clamp(10.5rem,14vw,13.4rem);height:auto;border-radius:1rem;border:4px solid white;box-shadow:0 .4rem 1.6rem #112d4c22}
+.bio{min-width:0}
+#name{font-size:clamp(3.6rem,5.1vw,5rem);letter-spacing:-.045em;line-height:1.08;margin:0 0 .55rem -.035em}
+.actions{gap:1.2rem;font-size:.95rem;font-weight:500;color:#114e93;margin-top:1.6rem;flex-wrap:wrap}
+.actions a{gap:.52rem;min-height:2.8rem}
+.actions .cv{background:#104f9d;color:white;padding:.6rem 1.15rem;border-radius:.45rem;box-shadow:0 2px 4px #14377216}
+.actions .cv:hover{background:#083d7a}
+.orcid{position:relative;padding-left:1.25rem}
+.orcid:before{content:'';position:absolute;left:0;height:1.4rem;width:1px;background:#b7cbdd}
+.orcid svg{width:1.6rem;height:1.6rem;stroke:none}
+.background{padding-block:clamp(2.2rem,3.6vw,3.4rem) 4rem}
+.background h2{display:flex;align-items:center;gap:1.65rem;letter-spacing:-.03em;font-size:clamp(1.85rem,2.45vw,2.4rem);margin-bottom:1.65rem}
+.background h2:after{content:"";height:1px;background:var(--line);flex:1}
+.degrees{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2.2rem,5vw,5rem)}
+.degrees article{position:relative}
+.degrees article+article:before{position:absolute;content:"";background:var(--line);width:1px;left:clamp(-2.5rem,-2.5vw,-1.1rem);top:.35rem;bottom:.35rem}
+.degrees h3{font-size:clamp(1.35rem,1.8vw,1.65rem);letter-spacing:-.02em;margin:.3rem 0 .55rem;text-wrap:balance}
+.background p{color:var(--text);font-size:1.125rem;text-wrap:pretty;line-height:1.7}
+.background .period{color:var(--blue);font-weight:600;font-size:1.0625rem;font-variant-numeric:tabular-nums}
+.focus{margin-top:.45rem}
+.focus strong{font-weight:500;color:#174d84;white-space:nowrap}
+.focus strong:after{content:"";display:inline-block;vertical-align:-.12rem;width:1px;height:1rem;background:#aec3d9;margin:0 .6rem 0 .8rem}
+.skills{margin-top:clamp(2.3rem,4vw,3.6rem)}
+.background .skills h2{margin-bottom:.55rem}
+.expertise article{display:grid;grid-template-columns:minmax(15rem,30%) 1fr;gap:clamp(2rem,4.5vw,4.25rem);align-items:baseline;padding:1.3rem 0}
+.expertise article+article{border-top:1px solid #e0e7ee}
+.expertise h3{font-size:clamp(1.13rem,1.4vw,1.3rem);line-height:1.4;letter-spacing:-.015em;text-wrap:balance}
+.expertise p{max-width:74ch}
+.block{padding-block:clamp(3rem,4vw,4rem) clamp(3.75rem,5.3vw,5.2rem)}
+.block h1,#patent-title{display:flex;align-items:center;gap:1.6rem;font-size:clamp(2.35rem,3.4vw,3.15rem);letter-spacing:-.035em}
+.block h1:after,.block h1:before,#patent-title:after,#patent-title:before{content:'';height:1px;background:var(--line);flex:1}
+#research{max-width:72rem}
+.project{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;gap:clamp(2rem,4.5vw,4rem);padding-block:clamp(2.4rem,4vw,3.5rem)}
+.project+.project{border-top:1px solid var(--line)}
+.project h2{font-size:clamp(1.6rem,2.2vw,2rem);letter-spacing:-.02em}
+.project p,.outlook p{color:var(--text);line-height:1.72;text-wrap:pretty}
+.project .lab{color:#365e88;margin:.4rem 0 1.2rem;font-size:.96rem;font-weight:500}
+.project p+p:not(.lab){margin-top:.95rem}
+.study{display:inline-block;margin-top:1.05rem;font-weight:500;color:var(--blue);font-size:.96rem}
+.project img{display:block;width:100%;height:auto}
+.project figcaption{margin-top:1rem;font-size:.91rem;color:#4a607a;line-height:1.55}
+.outlook{border-top:1px solid var(--line);padding-top:2.2rem;display:flex;align-items:baseline;gap:3rem}
+.outlook h2{font-size:1.55rem;flex-shrink:0}
+#publications{background:#f5f8fc;border-top:1px solid #e8eef6}
+.group{display:grid;grid-template-columns:16% 1fr;align-items:start;margin-top:3rem;padding-right:4%}
+.group+.group{padding-top:2.6rem;border-top:1px solid #cbd9e8;margin-top:2.4rem}
+.group>h2,#patents .group>h3{font-size:2.15rem;line-height:1;color:var(--blue)}
+.paper+.paper{border-top:1px solid var(--line);padding-top:2rem;margin-top:1.7rem}
+.paper h3,.paper h4{font-size:clamp(1.25rem,1.6vw,1.48rem);line-height:1.3;letter-spacing:-.012em;text-wrap:pretty}
+.paper sub{font-size:65%;line-height:0}
+.authors{color:#42556c;margin:.65rem 0 .1rem}
+strong{font-weight:600;color:var(--ink)}
+.source{color:#334a66}
+.tools{margin-top:.55rem;gap:.25rem 1.5rem;flex-wrap:wrap;color:var(--blue);font-weight:500;font-size:.91rem}
+.tools button{gap:.42rem;min-height:2.4rem}
+.tools svg{width:1rem;height:1rem}
+footer{border-top:1px solid #e2eaf2}
+footer .wrap{justify-content:space-between;font-size:.93rem;padding:1.8rem 0;color:#47607d}
+footer a{color:var(--blue)}
+@media(max-width:1170px){
+  .wrap{width:89%}
+}
+@media(max-width:980px){
+  #research{max-width:44rem}
+  .project{grid-template-columns:minmax(0,1fr);gap:1.7rem}
+  .project figure{width:100%;max-width:40rem;margin-inline:auto}
+  .project figcaption{margin-top:.65rem}
+  .outlook{display:block}
+  .outlook h2{margin-bottom:.65rem}
+  :root{--bar:4.5rem}
+  .brand{font-size:1.5rem}
+  nav{font-size:1.075rem;gap:1.5rem}
+  .group{grid-template-columns:13% 1fr;padding-right:0}
+}
+@media(max-width:800px){
+  :root{--bar:6.4rem}
+  .bar{flex-direction:column;align-items:center;justify-content:center}
+  .brand{height:3.55rem;gap:.5rem;font-size:1.55rem}
+  .brand img{width:1.9rem;height:1.9rem}
+  nav{justify-content:center;gap:clamp(.75rem,4vw,2.5rem);height:2.8rem;font-size:clamp(.875rem,4.25vw,1.1rem)}
+  nav a:after{bottom:0}
+  .wrap{width:89%}
+  .block{padding:2.5rem 0}
+  .block h1,#patent-title{gap:1rem;font-size:2.25rem}
+  .group{display:block;margin-top:2rem}
+  .group>h2,#patents .group>h3{margin-bottom:1.5rem;font-size:1.85rem}
+  .paper p{font-size:1rem}
+  .tools{column-gap:1.15rem}
+}
+@media(max-width:480px){
+  .actions svg{width:1.1rem;height:1.1rem}
+  .tools{display:grid;justify-items:start;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){
+  :root{scroll-behavior:auto}
+  *{transition:none!important}
+}
+
+@media(max-width:1100px){
+  .identity{gap:1.8rem}
+  .actions{gap:1rem}
+  .orcid{padding-left:1rem}
+  .focus strong{display:block}
+  .focus strong:after{display:none}
+}
+@media(max-width:940px){
+  .actions{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1.25rem;margin-top:.65rem;justify-items:start}
+  .actions .mail{grid-row:1;grid-column:1/3}
+  .orcid{padding:0}
+  .orcid:before{display:none}
+  .orcid:after{content:"ORCID"}
+}
+@media(max-width:800px){
+  .identity{gap:1.5rem}
+  .portrait{width:9.1rem}
+  #name{font-size:3rem}
+  .background h2{margin-bottom:1.35rem}
+}
+@media(max-width:720px){
+  .expertise article{grid-template-columns:1fr;gap:.45rem}
+}
+@media(max-width:650px){
+  .degrees{grid-template-columns:1fr;gap:1.5rem}
+  .degrees article+article{border-top:1px solid var(--line);padding-top:1.5rem}
+  .degrees article+article:before{display:none}
+  .background{padding-bottom:2.5rem}
+  .focus strong{display:inline}
+  .focus strong:after{display:inline-block}
+  .portrait{width:8.6rem}
+  .identity{padding:2rem 0}
+}
+@media(max-width:520px){
+  .identity{flex-direction:column;gap:1.15rem;text-align:center}
+  .portrait{width:9.25rem}
+  .actions{justify-items:center;width:fit-content;margin:.2rem auto 0;grid-template-columns:1fr 1fr;gap:.45rem 1.3rem}
+  .actions .cv{justify-self:end;padding:.55rem .92rem;white-space:nowrap}
+  .actions .orcid{justify-self:start}
+  .actions .mail{font-size:.91rem}
+  .focus strong{display:block}
+  .focus strong:after{display:none}
+}

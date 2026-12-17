@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1972" height="1280" viewBox="0 0 1972 1280" font-family="Arial, Liberation Sans, sans-serif" font-size="32" letter-spacing=".6">
+<title>Proposed mechanisms of gill injury in Corbicula fluminea exposed to Microcystis aeruginosa exudates</title>
+<desc>Extrinsic and intrinsic signals converge on the mitochondrial and caspase pathways. Red arrows denote significant enrichment, blue arrows significant protein enrichment, and green arrows metabolite enrichment that was not statistically significant.</desc>
+<defs>
+ <marker id="head" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="14" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 14 6 0 12Z" fill="#070707"/></marker>
+ <linearGradient id="flow"><stop stop-color="#f1f5f8"/><stop offset="1" stop-color="#064a94"/></linearGradient>
+ <linearGradient id="pink" x2="1" y2="1"><stop stop-color="#fff2f3"/><stop offset="1" stop-color="#ffc6cb"/></linearGradient>
+ <radialGradient id="pearl" cx=".35" cy=".3" r=".7"><stop stop-color="#fff5d9"/><stop offset="1" stop-color="#ffcc68"/></radialGradient>
+ <radialGradient id="green" cx=".35" cy=".32" r=".78"><stop stop-color="#96e7ab"/><stop offset=".85" stop-color="#267361"/></radialGradient>
+ <radialGradient id="plum" cx=".35" cy=".3"><stop stop-color="#ff78ab"/><stop offset="1" stop-color="#b12152"/></radialGradient>
+ <radialGradient id="orange" cx=".34" cy=".3"><stop stop-color="#ffee2c"/><stop offset="1" stop-color="#fa8009"/></radialGradient>
+ <radialGradient id="cyan" cx=".27" cy=".26"><stop stop-color="#69ddff"/><stop offset="1" stop-color="#008bcc"/></radialGradient>
+ <radialGradient id="red"><stop stop-color="#ff8682"/><stop offset=".85" stop-color="#ce3225"/></radialGradient>
+ <pattern id="lipid" width="12" height="52" patternUnits="userSpaceOnUse" y="209">
+   <path d="M4 7Q1 15 4 26M8 7Q12 18 8 26M4 45Q1 36 4 26M8 45Q12 36 8 26" stroke="#80afc9" fill="none" stroke-width="1.7"/>
+   <g fill="url(#pearl)" stroke="#c18d3b"><circle cx="6" cy="6" r="5.6"/><circle cx="6" cy="46" r="5.6"/></g>
+ </pattern>
+ <path id="up" d="M-16 16 0 0 16 16H7V48H-7V16Z" fill="currentColor"/>
+ <path id="next" d="M0 0H84V-14L145 10 84 34V20H0Z" fill="url(#flow)"/>
+ <g id="fas" fill="url(#green)" stroke="#104a3c" stroke-width="2.5">
+  <ellipse cx="0" cy="-2" rx="9" ry="16"/><ellipse cy="26" rx="9" ry="17"/><ellipse cy="52" rx="9" ry="17"/><rect x="-6" y="63" width="12" height="68" rx="6"/>
+ </g>
+ <g id="apaf" fill="url(#cyan)" stroke="#04609b" stroke-width="2">
+  <circle r="9" cy="-19"/><circle r="8" cy="-30"/><ellipse rx="6" ry="9" cy="-42"/><path d="M0-48q18-4 16-16" fill="none" stroke-width="4"/><circle cx="16" cy="-66" r="12" fill="url(#red)"/>
+ </g>
+ <g id="alga" fill="#b9e2a6" stroke="#387d1e" stroke-width="3"><circle r="13"/></g>
+ <style>.line{stroke:#090909;stroke-width:3;fill:none}.arrow{marker-end:url(#head)}.sig{color:#c90000}.prot{color:#084f6a}.met{color:#114719}</style>
+</defs>
+<rect width="1972" height="1280" fill="white"/>
+<path d="M152 260H1777V1025H152Z" fill="#fbf0cc"/>
+<rect x="152" y="209" width="1625" height="52" fill="url(#lipid)"/>
+<g text-anchor="middle" font-size="36"><text x="378" y="74">Extrinsic lethal stimuli</text><text x="1083" y="74">Intrinsic lethal stimuli</text><text x="1205" y="181">Sphingosine</text></g>
+<path class="line arrow" d="M370 91V131"/><path class="line arrow" d="M1070 90V327"/>
+<g transform="translate(370 163)">
+ <use xlink:href="#fas" x="-13"/><use xlink:href="#fas" x="13"/><use xlink:href="#fas"/>
+ <g fill="url(#orange)" stroke="#bd6703" stroke-width="3"><circle cx="-10" cy="-24" r="11"/><circle cx="13" cy="-24" r="11"/></g>
+ <g fill="url(#plum)" stroke="#63002e" stroke-width="3"><path d="M-16 127Q7 121 5 143Q-2 173-20 160Q-32 146-16 127Z"/><path d="M-9 160Q9 127 29 155Q37 184 14 191Q-20 187-9 160Z"/></g>
+</g>
+<text x="414" y="190">FAS receptor</text><text x="423" y="322">FADD</text>
+<path class="line arrow" d="M370 364V492"/>
+<text x="260" y="525">Caspase-8</text><use xlink:href="#up" x="450" y="483" class="sig"/>
+<text x="249" y="611">Caspase-10</text>
+<text x="518" y="568">BID</text><text x="642" y="568">tBID</text>
+<path class="line arrow" d="M461 557h50"/><path class="line arrow" d="M583 557h51"/>
+<g stroke="#de7782" stroke-width="3">
+ <ellipse cx="1085" cy="570" rx="277" ry="111" fill="url(#pink)"/>
+ <path d="M891 501C824 527 807 571 851 607C882 632 872 544 897 547S896 636 931 651S948 566 972 558S970 657 1001 650S1017 588 1037 609 1044 653 1073 647 1080 609 1108 601 1118 657 1144 642 1156 580 1182 582 1188 627 1220 620 1232 549 1256 554 1251 634 1293 618 1351 538 1300 523 1290 565 1265 541 1236 477 1215 506 1229 565 1198 545 1172 472 1151 498 1168 556 1130 552 1114 487 1080 504 1104 563 1066 549 1046 472 1018 498 1034 544 1000 552 986 464 950 499 978 573 943 554 935 489 891 501Z" fill="#ffe7e9" stroke-width="5" stroke="#e59aa4"/>
+</g>
+<g font-size="31" text-anchor="middle">
+ <g transform="translate(975 479) rotate(19)"><rect x="-51" y="-22" width="102" height="44" rx="22" fill="#ffdbb3" stroke="#b5661a" stroke-width="3"/><text y="10">BCL-2</text></g>
+ <g transform="translate(1138 479) rotate(-16)"><rect x="-54" y="-22" width="108" height="44" rx="22" fill="#ffdbb3" stroke="#b5661a" stroke-width="3"/><text y="10">BCL-XL</text></g>
+ <g transform="translate(968 656) rotate(16)"><rect x="-43" y="-21" width="86" height="42" rx="21" fill="#ffdbb3" stroke="#b5661a" stroke-width="3"/><text y="10">BAK</text></g>
+ <g transform="translate(1120 658) rotate(-13)"><rect x="-43" y="-21" width="86" height="42" rx="21" fill="#ffdbb3" stroke="#b5661a" stroke-width="3"/><text y="10">BAX</text></g>
+ <text transform="translate(1178 572) rotate(-14)">Mitochondrial</text>
+</g>
+<path class="line" d="M716 557H823V656H923M733 620V357H960M723 620h20M1033 612H919V623M1033 612H1087V633M1033 612V601M1023 601H1044M1067 601V525M1057 601H1077M1058 416H988V441M1058 416H1137V443M1058 416V390M1047 390H1069"/>
+<path class="line arrow" d="M917 656H931"/><path class="line arrow" d="M952 357H966"/><path class="line arrow" d="M1137 735V684"/>
+<text x="984" y="369">Cathepsin D</text><use xlink:href="#up" class="prot" x="1196" y="329"/><use xlink:href="#up" class="sig" x="1233" y="329"/>
+<text x="702" y="668">IAP</text><use xlink:href="#up" class="sig" x="781" y="629"/>
+<path class="line" d="M726 694v41m-10 0h20"/><text x="639" y="772">Caspase-3</text>
+<text x="1076" y="759">ceramide</text>
+<path class="line arrow" stroke-dasharray="10 7" d="M1278 571H1357"/>
+<text x="1360" y="582">CytC</text><use xlink:href="#up" transform="translate(1456 597) rotate(180)" class="sig"/>
+<text x="1324" y="467">APAF1</text>
+<g fill="url(#cyan)" stroke="#0469a8" stroke-width="2"><path d="M1380 407Q1379 380 1400 380T1425 410" stroke-width="10" fill="none"/><circle cx="1380" cy="414" r="11"/><circle cx="1425" cy="414" r="11"/><circle cx="1398" cy="354" r="11"/><circle cx="1379" cy="374" r="10"/><circle cx="1416" cy="375" r="11"/></g>
+<path class="line" d="M1472 448H1489V580H1472"/><path class="line arrow" d="M1489 514H1520"/>
+<g transform="translate(1637 472)">
+ <circle r="26" fill="#bb3d32" stroke="#005e9e" stroke-width="4"/>
+ <use xlink:href="#apaf"/><use xlink:href="#apaf" transform="rotate(51.4)"/><use xlink:href="#apaf" transform="rotate(102.8)"/><use xlink:href="#apaf" transform="rotate(154.2)"/><use xlink:href="#apaf" transform="rotate(205.6)"/><use xlink:href="#apaf" transform="rotate(257)"/><use xlink:href="#apaf" transform="rotate(308.4)"/>
+ <circle r="9" fill="#ffe471" stroke="white" stroke-width="4"/>
+</g>
+<text x="1552" y="589">Apoptosome</text>
+<path class="line arrow" d="M1633 605V798"/>
+<text x="1346" y="678">Taurine</text><use xlink:href="#up" class="met" x="1489" y="642"/>
+<path class="line arrow" d="M1404 729V682"/><text x="1281" y="776">Hypotaurine</text><use xlink:href="#up" class="sig" x="1516" y="738"/>
+<text x="1540" y="839">Caspase-9</text><use xlink:href="#up" class="sig" x="1749" y="798"/>
+<path class="line arrow" d="M356 627V822H650"/><path class="line arrow" d="M1538 825L894 822"/>
+<text x="657" y="841">Caspase-7</text><use xlink:href="#up" class="prot" x="843" y="803"/><use xlink:href="#up" class="sig" x="875" y="803"/>
+<path class="line arrow" stroke-dasharray="10 8" d="M746 858V961"/>
+<rect x="623" y="967" width="240" height="53" stroke="#c00" fill="#fffdf0" stroke-width="3"/><text x="650" y="1005" fill="#c00">Apoptosis</text>
+<g text-anchor="middle" font-size="28">
+ <use xlink:href="#up" class="sig" x="1145" y="859"/><text x="1441" y="890">Significant enrichment</text>
+ <use xlink:href="#up" class="prot" x="1145" y="916"/><text x="1441" y="949">Protein Significant enrichment</text>
+ <use xlink:href="#up" class="met" x="1145" y="975"/><text x="1441" y="1013">Metabolite enrichment but not significant</text>
+</g>
+<text x="15" y="1071" font-size="36">Mechanism:</text>
+<use xlink:href="#alga" x="51" y="1123"/><use xlink:href="#alga" x="114" y="1108"/><use xlink:href="#alga" x="87" y="1149"/><use xlink:href="#alga" x="69" y="1162"/><use xlink:href="#alga" x="139" y="1141"/><use xlink:href="#alga" x="103" y="1182"/>
+<text x="67" y="1234" fill="#b00">MaE</text>
+<use xlink:href="#next" x="173" y="1157"/><text x="188" y="1132">Disrupt</text>
+<text x="336" y="1112">•</text><text x="381" y="1112">Neurotransmitter synthesis and signaling</text>
+<text x="336" y="1171">•</text><text x="381" y="1171">Sphingolipid metabolism</text>
+<text x="336" y="1230">•</text><text x="381" y="1230">Apoptosis-related pathways</text>
+<use xlink:href="#next" x="1026" y="1157"/><text x="1059" y="1144">Cause</text>
+<g text-anchor="middle"><text x="1350" y="1141">Excitatory</text><text x="1350" y="1181">neurotoxicity and</text><text x="1350" y="1221">apoptosis</text></g>
+<use xlink:href="#next" x="1527" y="1157"/><text x="1548" y="1140">Inhibit</text>
+<text x="1810" y="1164" text-anchor="middle">Respiration and</text><text x="1810" y="1204" text-anchor="middle">feeding functions</text>
+</svg>
